@@ -19,7 +19,7 @@ document.addEventListener("DOMContentLoaded",function(){
                 <p id="Description_para">Description:<span class="normal">${selectedProduct.description}</span></span></p>
                 <span id="price_tag">Price: <span id="currency">&#8377;</span> <span id="price_value">${Math.round(selectedProduct.price)*90}</span></span>
                 <button id="Add_to_Cart">Add to Cart</button>
-                <button id="Back_to_Home" onclick="window.location.href='./Home.html'">Back to Home</button>
+                <button id="Back_to_Home" onclick="window.location.href='./index.html'">Back to Home</button>
                 <span id="Rating_value">Rating: <span class="normal">${selectedProduct.rating} &#9733;</span></span><br/>
                 </div>
                 <div id="Reviews_Container">Customer Reviews

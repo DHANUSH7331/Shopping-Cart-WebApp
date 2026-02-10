@@ -19,7 +19,7 @@ document.getElementById("Login_Container").addEventListener("submit",(e)=>{
     //  console.log(Logindata);
     if(email == Logindata.email && password == Logindata.password){
         alert("Login Successful!!!!")
-        window.location.href = "./Home.html"
+        window.location.href = "./index.html"
     }
     else{
         alert("Inavalid Credentials!!!!")
